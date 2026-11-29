@@ -1,6 +1,6 @@
 {
-  "auditTimestamp": "2026-11-28T23:18:13.370Z",
-  "durationMs": 64,
+  "auditTimestamp": "2026-11-29T05:22:44.542Z",
+  "durationMs": 54,
   "healthScore": 70,
   "auditStatus": "DEGRADED",
   "monitoredPolicies": [
@@ -40,7 +40,7 @@
       "sourceId": "src-inz-aewv",
       "version": 5,
       "contentHash": "9c570631d885",
-      "lastCheckedAt": "2026-11-28T23:18:05.949Z",
+      "lastCheckedAt": "2026-11-29T05:22:35.808Z",
       "freshnessStatus": "FRESH",
       "summary": "官方已核验基准"
     },
@@ -68,15 +68,15 @@
     "fxRates": {
       "status": "ACTIVE",
       "rates": {
-        "USD_CNY": 6.6709,
-        "EUR_CNY": 7.3017,
-        "NZD_CNY": 3.648,
-        "AUD_CNY": 4.4359,
-        "CAD_CNY": 4.6834,
-        "JPY_CNY": 0.04182,
-        "lastUpdated": "Sat, 28 Nov 2026 00:02:31 +0000"
+        "USD_CNY": 6.675,
+        "EUR_CNY": 7.3059,
+        "NZD_CNY": 3.6513,
+        "AUD_CNY": 4.4411,
+        "CAD_CNY": 4.6866,
+        "JPY_CNY": 0.04184,
+        "lastUpdated": "Sun, 29 Nov 2026 00:02:31 +0000"
       },
-      "lastUpdated": "Sat, 28 Nov 2026 00:02:31 +0000"
+      "lastUpdated": "Sun, 29 Nov 2026 00:02:31 +0000"
     }
   },
   "recommendations": [
