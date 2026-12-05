@@ -1,6 +1,6 @@
 {
-  "auditTimestamp": "2026-12-05T15:08:11.369Z",
-  "durationMs": 62,
+  "auditTimestamp": "2026-12-05T23:46:30.926Z",
+  "durationMs": 46,
   "healthScore": 70,
   "auditStatus": "DEGRADED",
   "monitoredPolicies": [
