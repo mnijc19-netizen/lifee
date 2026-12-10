@@ -1,13 +1,13 @@
 {
-  "collectedAt": "2026-12-09T09:22:14.818Z",
+  "collectedAt": "2026-12-10T02:18:03.740Z",
   "rates": {
-    "USD_CNY": 6.6849,
-    "EUR_CNY": 7.2608,
-    "NZD_CNY": 3.6158,
-    "AUD_CNY": 4.3949,
-    "CAD_CNY": 4.691,
-    "JPY_CNY": 0.04161,
-    "lastUpdated": "Wed, 09 Dec 2026 00:02:32 +0000"
+    "USD_CNY": 6.6856,
+    "EUR_CNY": 7.2744,
+    "NZD_CNY": 3.633,
+    "AUD_CNY": 4.4094,
+    "CAD_CNY": 4.6824,
+    "JPY_CNY": 0.04149,
+    "lastUpdated": "Thu, 10 Dec 2026 00:02:32 +0000"
   },
   "sourcesChecked": 25,
   "manifestSummary": {
