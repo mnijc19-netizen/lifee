@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-16T08:21:00.662Z",
+  "collectedAt": "2026-12-16T20:44:12.135Z",
   "rates": {
     "USD_CNY": 6.7073,
     "EUR_CNY": 7.2142,
@@ -15,7 +15,7 @@
     "REACHABLE": 8,
     "CACHED": 3,
     "MANUAL": 2,
-    "BLOCKED": 3,
+    "BLOCKED": 0,
     "STATIC": 1,
     "FAILED": 4,
     "UNKNOWN": 0
