@@ -1,13 +1,13 @@
 {
-  "snapshotTimestamp": "2026-12-15T13:40:24.026Z",
+  "snapshotTimestamp": "2026-12-16T08:21:00.949Z",
   "rates": {
-    "USD_CNY": 6.7017,
-    "EUR_CNY": 7.207,
-    "NZD_CNY": 3.5876,
-    "AUD_CNY": 4.3312,
-    "CAD_CNY": 4.6463,
+    "USD_CNY": 6.7073,
+    "EUR_CNY": 7.2142,
+    "NZD_CNY": 3.5939,
+    "AUD_CNY": 4.3178,
+    "CAD_CNY": 4.6507,
     "JPY_CNY": 0.04143,
-    "lastUpdated": "Tue, 15 Dec 2026 00:02:31 +0000"
+    "lastUpdated": "Wed, 16 Dec 2026 00:02:31 +0000"
   },
   "policyBenchmarks": {
     "de_chancenkarte_annual_eur": 13092,
