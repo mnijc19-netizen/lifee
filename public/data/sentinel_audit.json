@@ -1,6 +1,6 @@
 {
-  "auditTimestamp": "2026-12-18T11:55:41.382Z",
-  "durationMs": 66,
+  "auditTimestamp": "2026-12-18T17:20:58.031Z",
+  "durationMs": 68,
   "healthScore": 70,
   "auditStatus": "DEGRADED",
   "monitoredPolicies": [
@@ -40,7 +40,7 @@
       "sourceId": "src-inz-aewv",
       "version": 5,
       "contentHash": "9c570631d885",
-      "lastCheckedAt": "2026-12-18T11:55:34.897Z",
+      "lastCheckedAt": "2026-12-18T17:20:48.687Z",
       "freshnessStatus": "FRESH",
       "summary": "官方已核验基准"
     },
