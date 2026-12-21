@@ -1,6 +1,6 @@
 {
-  "auditTimestamp": "2026-12-20T21:01:54.754Z",
-  "durationMs": 43,
+  "auditTimestamp": "2026-12-21T03:48:23.553Z",
+  "durationMs": 48,
   "healthScore": 70,
   "auditStatus": "DEGRADED",
   "monitoredPolicies": [
@@ -68,15 +68,15 @@
     "fxRates": {
       "status": "ACTIVE",
       "rates": {
-        "USD_CNY": 6.7135,
-        "EUR_CNY": 7.1756,
-        "NZD_CNY": 3.5948,
+        "USD_CNY": 6.7084,
+        "EUR_CNY": 7.1666,
+        "NZD_CNY": 3.5932,
         "AUD_CNY": 4.3364,
-        "CAD_CNY": 4.6541,
-        "JPY_CNY": 0.04152,
-        "lastUpdated": "Sun, 20 Dec 2026 00:02:31 +0000"
+        "CAD_CNY": 4.6533,
+        "JPY_CNY": 0.0415,
+        "lastUpdated": "Mon, 21 Dec 2026 00:02:31 +0000"
       },
-      "lastUpdated": "Sun, 20 Dec 2026 00:02:31 +0000"
+      "lastUpdated": "Mon, 21 Dec 2026 00:02:31 +0000"
     }
   },
   "recommendations": [
