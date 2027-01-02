@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2027-01-02T04:41:50.087Z",
+  "collectedAt": "2027-01-02T12:57:15.541Z",
   "rates": {
     "USD_CNY": 6.6795,
     "EUR_CNY": 7.0545,
@@ -11,13 +11,13 @@
   },
   "sourcesChecked": 25,
   "manifestSummary": {
-    "LIVE_DATA": 1,
+    "LIVE_DATA": 2,
     "REACHABLE": 8,
     "CACHED": 3,
     "MANUAL": 2,
     "BLOCKED": 0,
     "STATIC": 1,
-    "FAILED": 3,
+    "FAILED": 4,
     "UNKNOWN": 0
   }
 }
